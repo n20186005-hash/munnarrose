@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 970" width="700" height="970" role="img" aria-labelledby="title desc">
+<title id="title">Munnar • Five routes from town</title>
+<desc id="desc">Eravikulam lies north, Attukad to the south and the lake road runs east towards Top Station. Routes are schematic. The key gives the visiting order.</desc>
+<rect width="700" height="970" rx="24" fill="#fffaf0"/>
+<path fill="#e1ecd9" d="M0 177Q99 39 220 185T469 50L526 0H0ZM700 330Q599 309 490 432T192 595H700Z"/>
+<g fill="none" stroke="#93b68b" stroke-width="3"><path d="M405 490 Q483 380 566 445 T720 398"/><path d="M405 509 Q483 404 566 462 T720 424"/><path d="M405 528 Q483 428 566 479 T720 450"/><path d="M405 547 Q483 452 566 496 T720 476"/><path d="M405 566 Q483 476 566 513 T720 502"/><path d="M405 585 Q483 500 566 530 T720 528"/></g>
+<path fill="#b2dded" d="M448 241Q460 167 485 212T535 184Q516 265 448 241M548 123Q560 94 604 148T548 123"/>
+<path d="M45 177l33-56 33 56 39-45 41 45M270 255l30-41 28 41 22-27 20 27" fill="none" stroke="#739579" stroke-width="4"/>
+<g fill="none" stroke-width="7" stroke-dasharray="10 11" stroke-linecap="round"><path stroke="#973458" d="M120 309 Q165 316 188 373 T258 370 Q302 348 347 319"/>
+<path stroke="#176542" d="M122 98 Q202 176 177 290 T152 465 Q144 528 88 556"/>
+<path stroke="#145d94" d="M456 262 Q500 241 515 204 T558 135"/>
+<path stroke="#774197" d="M152 465 Q195 425 199 388 T258 370 Q355 298 456 262"/>
+<path stroke="#914a11" d="M636 67 Q607 127 558 135 C506 170 547 230 462 267 Q391 316 347 319"/></g>
+<g font-family="system-ui,sans-serif" fill="#16352c" font-weight="700" font-size="23">
+<circle cx="120" cy="309" r="10" stroke="#16352c" stroke-width="4" fill="white"/><text x="25" y="280" stroke="#fffaf0" stroke-width="6" paint-order="stroke">Tea Museum</text>
+<circle cx="258" cy="370" r="10" stroke="#16352c" stroke-width="4" fill="white"/><text x="231" y="413" stroke="#fffaf0" stroke-width="6" paint-order="stroke">Rose Garden</text>
+<circle cx="347" cy="319" r="10" stroke="#16352c" stroke-width="4" fill="white"/><text x="365" y="347" stroke="#fffaf0" stroke-width="6" paint-order="stroke">Photo Point</text>
+<circle cx="122" cy="98" r="10" stroke="#16352c" stroke-width="4" fill="white"/><text x="28" y="65" stroke="#fffaf0" stroke-width="6" paint-order="stroke">Eravikulam</text>
+<circle cx="152" cy="465" r="10" stroke="#16352c" stroke-width="4" fill="white"/><text x="181" y="481" stroke="#fffaf0" stroke-width="6" paint-order="stroke">Blossom Park</text>
+<circle cx="88" cy="556" r="10" stroke="#16352c" stroke-width="4" fill="white"/><text x="113" y="573" stroke="#fffaf0" stroke-width="6" paint-order="stroke">Attukad Falls</text>
+<circle cx="456" cy="262" r="10" stroke="#16352c" stroke-width="4" fill="white"/><text x="476" y="289" stroke="#fffaf0" stroke-width="6" paint-order="stroke">Mattupetty Dam</text>
+<circle cx="515" cy="204" r="10" stroke="#16352c" stroke-width="4" fill="white"/><text x="360" y="199" stroke="#fffaf0" stroke-width="6" paint-order="stroke">Echo Point</text>
+<circle cx="558" cy="135" r="10" stroke="#16352c" stroke-width="4" fill="white"/><text x="380" y="133" stroke="#fffaf0" stroke-width="6" paint-order="stroke">Kundala Lake</text>
+<circle cx="636" cy="67" r="10" stroke="#16352c" stroke-width="4" fill="white"/><text x="485" y="52" stroke="#fffaf0" stroke-width="6" paint-order="stroke">Top Station</text>
+<circle cx="189" cy="382" r="10" stroke="#16352c" stroke-width="4" fill="white"/><text x="27" y="392" stroke="#fffaf0" stroke-width="6" paint-order="stroke">Munnar</text>
+<path d="M270 78l11-36 11 36-11-7Z" fill="#16352c"/><text x="271" y="105">N</text>
+<text x="432" y="563" fill="#285738">Tea slopes</text>
+<text x="27" y="637" font-size="32">Munnar · Five routes</text>
+<path d="M30 674h55" stroke="#973458" stroke-width="7" stroke-dasharray="12 7"/><text x="100" y="682" fill="#973458">1  Tea heritage</text><text font-size="20" font-weight="500" x="101" y="706">Tea Museum → Rose Garden → Photo Point</text>
+<path d="M30 731h55" stroke="#176542" stroke-width="7" stroke-dasharray="12 7"/><text x="100" y="739" fill="#176542">2  Mountain ecology</text><text font-size="20" font-weight="500" x="101" y="763">Eravikulam → Blossom Park → Attukad Falls</text>
+<path d="M30 788h55" stroke="#145d94" stroke-width="7" stroke-dasharray="12 7"/><text x="100" y="796" fill="#145d94">3  Reservoirs</text><text font-size="20" font-weight="500" x="101" y="820">Mattupetty Dam → Echo Point → Kundala Lake</text>
+<path d="M30 845h55" stroke="#774197" stroke-width="7" stroke-dasharray="12 7"/><text x="100" y="853" fill="#774197">4  Family gardens</text><text font-size="20" font-weight="500" x="101" y="877">Blossom Park → Rose Garden → Mattupetty Dam</text>
+<path d="M30 902h55" stroke="#914a11" stroke-width="7" stroke-dasharray="12 7"/><text x="100" y="910" fill="#914a11">5  Tea country</text><text font-size="20" font-weight="500" x="101" y="934">Top Station → Kundala Lake → Photo Point</text>
+<text x="28" y="955" font-size="19">Not to scale · Allow time for the drive back</text></g></svg>

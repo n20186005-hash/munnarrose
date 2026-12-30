@@ -55,6 +55,12 @@ const schema = [
         <h2>{GROUPS[id].label}</h2>
         <p>{GROUPS[id].blurb}</p>
         <div class="guide-grid">
+          {id === 'itineraries' && (
+            <a class="card guide-card" href="/itineraries/munnar-travel-map/">
+              <strong>Munnar travel map: five routes from town</strong>
+              <span>Compare tea heritage, mountain ecology, reservoirs, family gardens and a day in tea country by time and weather.</span>
+            </a>
+          )}
           {TOPICS.filter((t) => t.group === id).map((t) => (
             <a class="card guide-card" href={t.path}><strong>{t.h1}</strong><span>{t.description}</span></a>
           ))}
@@ -71,7 +77,7 @@ const schema = [
           <a class="card guide-card" href={GROUPS[id].hub}><strong>{GROUPS[id].label}</strong><span>{GROUPS[id].blurb}</span></a>
         ))}
       </div>
-      <p class="topic-note">These are independent, unofficial, nonprofit information pages. Current hours, charges, facilities and plant displays are not verified by this guide; confirm them with KFDC or current on-site notices before travelling.</p>
+      <p class="topic-note">This independent travel guide is unofficial. We may earn a commission if you book through a marked optional link to an external provider. Current hours, charges, facilities and plant displays are not verified by this guide; confirm them with KFDC or current on-site notices before travelling.</p>
       <p><a href="/">← Munnar Rose Garden home</a></p>
     </div>
   </section>

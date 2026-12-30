@@ -1905,7 +1905,7 @@ export const TOPICS: Topic[] = [
         heading: 'Booking checks',
         paragraphs: [
           'Confirm current rates, child policies, cancellation terms and any extra charges directly with the property or platform. Listings can be out of date, and this guide verifies none of them.',
-          'This site is an independent, unofficial, nonprofit information guide. It does not recommend specific accommodation, take bookings or verify safety, hygiene or accessibility claims.',
+          'This site is an independent, unofficial information guide. It does not recommend specific accommodation, take bookings or verify safety, hygiene or accessibility claims.',
         ],
       },
     ],

@@ -1,0 +1,186 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+export const prerender = true;
+const title = 'Munnar Travel Map | 5 Routes for Tea, Lakes and Gardens';
+const description = 'Choose a Munnar route by time and weather. Compare five mapped trips, check park closures and plan the return drive from the lakes or tea hills.';
+const path = '/itineraries/munnar-travel-map/';
+const url = 'https://munnarrose.com' + path;
+const tourUrl = 'https://www.viator.com/en-IN/tours/Munnar/Munnar-Tea-valley-Tour/d25293-139397P3?pid=P00339361&mcid=42383&medium=link&campaign=munnarrose-com';
+const faq = [
+  ['Which route fits a half day in Munnar?', 'Choose tea heritage if the museum is open. With only two hours, pair the Rose Garden with Photo Point and leave the reservoirs for another day.'],
+  ['Can I do the lake road without a car?', 'Check the outward and last return buses at the stand in town. If stops and pickups do not line up, choose one lake or agree a round trip with a driver. Do not count on finding a ride at Kundala.'],
+  ['Will Eravikulam be open in February?', 'Check the wildlife division’s notice for your year before making plans. Calving closures can cover February and March. A room reservation does not secure park access.'],
+  ['Should I take children to Top Station in the rain?', 'For a shorter ride choose the two gardens when paths are open. If rain makes paths slippery, ask the museum about indoor access, or wait in town until conditions improve.']
+];
+const schema = {'@context':'https://schema.org','@type':'FAQPage',url,inLanguage:'en',mainEntity:faq.map(([name,text])=>({'@type':'Question',name,acceptedAnswer:{'@type':'Answer',text}}))};
+---
+<BaseLayout title={title} description={description} lang="en" canonicalPath={path} analytics={false}>
+  <Fragment slot="head"><script type="application/ld+json" is:inline set:html={JSON.stringify(schema)}/></Fragment>
+  <section class="section hero topic-hero">
+    <div class="shell language-pair">
+      <div>
+        <nav class="crumbs" aria-label="Breadcrumb"><a href="/guides/">Visitor guides</a> › <a href="/itineraries/">Itineraries</a></nav>
+        <p class="kicker">Munnar · Kerala · India</p>
+        <h1>Munnar travel map: five routes from town</h1>
+        <p class="lead">The Rose Garden and the lakes share a road. Eravikulam takes you north, while Attukad lies south of town. Pick one trip below to avoid spending the best light crossing Munnar twice.</p>
+        <nav aria-label="Choose a route">
+          <p><a class="badge" href="#route-1" style="color:#973458">1 · Tea heritage · 3–4 hours</a></p>
+          <p><a class="badge" href="#route-2" style="color:#176542">2 · Mountain ecology · 6–8 hours</a></p>
+          <p><a class="badge" href="#route-3" style="color:#145d94">3 · Reservoirs · 4–6 hours</a></p>
+          <p><a class="badge" href="#route-4" style="color:#774197">4 · Family gardens · 3–5 hours</a></p>
+          <p><a class="badge" href="#route-5" style="color:#914a11">5 · Tea country · 5–7 hours</a></p>
+        </nav>
+        <p>Each trip starts and ends in central Munnar. Allowances include the return by car and a short break. Each first drive starts in town. Later drives start at the previous stop. These are planning ranges for open roads, with extra time needed for holiday queues or fog.</p>
+      </div>
+      <figure class="topic-photo">
+        <a href="/images/munnar-travel-map.svg"><img src="/images/munnar-travel-map.svg" width="700" height="970" alt="Five Munnar routes, with the national park north of town, the lake road to the east and the falls to the south. Open the larger map." /></a>
+        <figcaption>Open the map to enlarge it. Dashed lines connect visits in order. Approach and return drives are omitted. Use road signs for navigation.</figcaption>
+      </figure>
+    </div>
+  </section>
+  <section class="section" id="route-1">
+    <div class="shell">
+      <p class="kicker" style="color:#973458">Route 1 · 3–4 hours from town and back</p>
+      <h2>Tea heritage</h2>
+      <p class="lead">Start at Nallathanni if you like industrial history. Follow a tea leaf backwards from the factory machine to the clipped bushes on the Mattupetty road.</p>
+      <ol class="weather-grid">
+        <li class="card" style="border-top:5px solid #973458">
+          <h3>1. <a href="/nearby/tea-museum/">Tea Museum</a></h3>
+          <p class="small">Morning · 10–20 min from town · stay 60–90 min</p>
+          <p>Look for the Pelton wheel and ask how power reached the estates. Confirm museum admission and demonstration times separately with KDHP.</p>
+        </li>
+        <li class="card" style="border-top:5px solid #973458">
+          <h3>2. <a href="/floriculture-centre/">Rose Garden</a></h3>
+          <p class="small">Late morning · 20–35 min via town · stay 35–50 min</p>
+          <p>Compare the shapes gardeners train into shrubs with the low picking surface of tea. Ask at the KFDC gate for today’s entry charge.</p>
+        </li>
+        <li class="card" style="border-top:5px solid #973458">
+          <h3>3. <a href="/nearby/photo-point/">Photo Point</a></h3>
+          <p class="small">Before lunch · 5–15 min · stay 10–15 min</p>
+          <p>Trace a single row around the hill from a lawful roadside stop. No estate entry is planned. Skip the stop if parking would obstruct traffic.</p>
+        </li>
+      </ol>
+      <p class="topic-note">Check the museum date with <a href="https://booking.kdhptea.com/contact-us">KDHP</a> before fixing your taxi time. Allow 15–30 minutes back to town. You can see the hills independently without buying a plantation walk.</p>
+      <aside class="card" aria-labelledby="tea-tour">
+        <h3 id="tea-tour">Optional longer trip with pickup in Munnar</h3>
+        <p>If you want a driver to combine the tea stops with the lake road, check that your address falls within the tour’s 5 km Munnar pickup and drop-off area. The Munnar Tea Valley Tour allows about 30 minutes at the KFDC Floriculture Centre and lists Madupatty tea factory, Echo Point, Kundala, Top Station and the Tea Museum. It passes Mattupetty Dam without stopping.</p>
+        <p>Budget separately for garden, factory and museum admission. This tour provides no garden or tea estate pass. You can visit all three stops independently without buying this tour. You still pay for your own transport and any entry fees, including admission to the Tea Museum and Rose Garden.</p>
+        <p class="small">We may earn a commission if you book through this link. Viator handles bookings. Read <a href="https://www.viator.com/support/privacyPolicy">Viator’s privacy and cookies statement</a>.</p>
+        <a class="button" style="display:flex;width:100%;min-height:64px;align-items:center;justify-content:center;text-align:center;margin:0;box-sizing:border-box;overflow-wrap:anywhere" rel="sponsored" href={tourUrl}>Check Munnar Tea Valley Tour details on Viator</a>
+      </aside>
+    </div>
+  </section>
+  <section class="section" id="route-2">
+    <div class="shell">
+      <p class="kicker" style="color:#176542">Route 2 · 6–8 hours from town and back</p>
+      <h2>Mountain ecology</h2>
+      <p class="lead">For walkers with a dry afternoon. Visit the high grasslands first, then travel back through town towards Pallivasal to see how the vegetation changes near water.</p>
+      <ol class="weather-grid">
+        <li class="card" style="border-top:5px solid #176542">
+          <h3>1. <a href="/nearby/eravikulam-national-park/">Eravikulam</a></h3>
+          <p class="small">Morning · 25–45 min to the entrance · allow 2–3 hours</p>
+          <p>Reserve park entry for the correct date. Leave the car at the designated point, follow staff directions for the Rajamala shuttle and stay on the visitor path. Include queues and the ride down.</p>
+        </li>
+        <li class="card" style="border-top:5px solid #176542">
+          <h3>2. <a href="/nearby/blossom-park/">Blossom Park</a></h3>
+          <p class="small">After lunch · 35–60 min via town · stay 35–50 min</p>
+          <p>Look for the contrast between shade under planted trees and open slopes above. Check the park gate for entry fees and path restrictions.</p>
+        </li>
+        <li class="card" style="border-top:5px solid #176542">
+          <h3>3. <a href="/nearby/attukad-waterfalls/">Attukad Falls</a></h3>
+          <p class="small">Early afternoon · 20–40 min · stay 15–25 min</p>
+          <p>Check access and any local charges before taking the side road. Use an open public viewpoint only. Skip the turn in heavy rain or if there is no safe pull-off.</p>
+        </li>
+      </ol>
+      <p class="topic-note">Check <a href="https://www.eravikulamnationalpark.in/">park reservations</a> before hiring a car. The <a href="https://forest.kerala.gov.in/forestapp/public/uploads/whatsnew/govtorder24012026074544.pdf">2026 closure order</a> protected Nilgiri tahr calves from 1 February through 31 March that year. Verify fresh dates with the <a href="https://www.keralatourism.org/ecotourism/contact-us">Forest Information Centre</a>. Allow 30–50 minutes back from Attukad. If the park closes, switch to tea heritage.</p>
+    </div>
+  </section>
+  <section class="section" id="route-3">
+    <div class="shell">
+      <p class="kicker" style="color:#145d94">Route 3 · 4–6 hours from town and back</p>
+      <h2>Reservoirs</h2>
+      <p class="lead">For anyone who wants a day beside water. Munnar is inland, so this route follows the Mattupetty road from a dam to two very different stretches of shore.</p>
+      <ol class="weather-grid">
+        <li class="card" style="border-top:5px solid #145d94">
+          <h3>1. <a href="/nearby/mattupetty-dam/">Mattupetty Dam</a></h3>
+          <p class="small">Morning · 35–60 min from town · stay 30–45 min</p>
+          <p>Start with the broad view of the reservoir. Check barriers and parking fees on arrival. Allow extra time only if the boat counter confirms departures.</p>
+        </li>
+        <li class="card" style="border-top:5px solid #145d94">
+          <h3>2. <a href="/nearby/echo-point/">Echo Point</a></h3>
+          <p class="small">Late morning · 10–20 min · stay 20–30 min</p>
+          <p>Pause where the hills face each other across the water. Follow posted access and fee notices. Listen quietly rather than calling towards wildlife.</p>
+        </li>
+        <li class="card" style="border-top:5px solid #145d94">
+          <h3>3. <a href="/nearby/kundala-lake/">Kundala Lake</a></h3>
+          <p class="small">Around noon · 20–35 min · stay 40–60 min</p>
+          <p>Look for reflections where the tea slopes meet the reservoir. Ask which paths are open and check local charges. Keep clear of the waterline.</p>
+        </li>
+      </ol>
+      <p class="topic-note">Agree a return pickup at Kundala before leaving town. Budget 60–90 minutes back. Choose one boat counter at most and check life jackets and weather there. The shore itinerary works without a boat booking.</p>
+    </div>
+  </section>
+  <section class="section" id="route-4">
+    <div class="shell">
+      <p class="kicker" style="color:#774197">Route 4 · 3–5 hours from town and back</p>
+      <h2>Family gardens</h2>
+      <p class="lead">For children who enjoy short challenges. Start south of town, break for a snack in the centre and finish on the flower garden road.</p>
+      <ol class="weather-grid">
+        <li class="card" style="border-top:5px solid #774197">
+          <h3>1. <a href="/nearby/blossom-park/">Blossom Park</a></h3>
+          <p class="small">Morning · 10–20 min from town · stay 40–60 min</p>
+          <p>Let children find three leaf shapes before the car journey. Check admission and toilets at the gate before promising a play session.</p>
+        </li>
+        <li class="card" style="border-top:5px solid #774197">
+          <h3>2. <a href="/floriculture-centre/">Rose Garden</a></h3>
+          <p class="small">Late morning · 20–35 min via town · stay 30–45 min</p>
+          <p>Pick a colour and look for it in leaves as well as petals. Confirm KFDC entry and ask for the easiest open path before taking a pushchair in.</p>
+        </li>
+        <li class="card" style="border-top:5px solid #774197">
+          <h3>3. <a href="/nearby/mattupetty-dam/">Mattupetty Dam</a></h3>
+          <p class="small">Early afternoon · 25–45 min · stay 20–35 min</p>
+          <p>Find the line where forest meets water from a permitted viewing area. Check parking charges. If there is no protected place to stand, head back.</p>
+        </li>
+      </ol>
+      <p class="topic-note">Arrange a suitable child seat with the driver in advance. No activity package is needed. Keep 35–60 minutes for the return or finish at the garden and use the <a href="/family-visit/">family visit guide</a>.</p>
+    </div>
+  </section>
+  <section class="section" id="route-5">
+    <div class="shell">
+      <p class="kicker" style="color:#914a11">Route 5 · 5–7 hours from town and back</p>
+      <h2>Tea country</h2>
+      <p class="lead">For photographers who want the furthest ridge before the midday haze. Drive out along the reservoir road first and take the close views on the way home.</p>
+      <ol class="weather-grid">
+        <li class="card" style="border-top:5px solid #914a11">
+          <h3>1. <a href="/nearby/top-station/">Top Station</a></h3>
+          <p class="small">Early morning · 90–135 min from town · stay 30–50 min</p>
+          <p>Confirm road access, viewpoint admission and any steps before descending. If cloud hides the ridge, save the walking time for Kundala.</p>
+        </li>
+        <li class="card" style="border-top:5px solid #914a11">
+          <h3>2. <a href="/nearby/kundala-lake/">Kundala Lake</a></h3>
+          <p class="small">Late morning · 30–50 min · stay 30–45 min</p>
+          <p>Look uphill from the permitted lake approach for the pattern of tea fields. Check site fees and stay outside gates. No boat ticket is needed for this plan.</p>
+        </li>
+        <li class="card" style="border-top:5px solid #914a11">
+          <h3>3. <a href="/nearby/photo-point/">Photo Point</a></h3>
+          <p class="small">After lunch · 45–75 min via Mattupetty · stay 10–20 min</p>
+          <p>Compare the spacing of the bushes with the distant rows at Kundala. Use a safe public stopping area only. Ask before photographing workers or paying for props.</p>
+        </li>
+      </ol>
+      <p class="topic-note">Confirm the full return fare and turnaround time before departure. Allow 15–30 minutes from Photo Point to town. If the ridge road is closed, turn back at the last open stop. An estate tour is optional and requires permission.</p>
+    </div>
+  </section>
+  <section class="section">
+    <div class="shell">
+      <h2>Before you leave town</h2>
+      <p><a href="https://www.keralatourism.org/munnar/location-munnar">Buses connect Munnar with major Kerala towns</a>. Keep the <a href="/transport/from-kochi/">Kochi journey</a> separate from a long sightseeing day. For <a href="/transport/from-munnar-town/">local rides</a>, write down waiting time, parking costs and the return fare. Save the pickup point and driver’s number offline.</p>
+      <p>For scale, <a href="https://www.keralatourism.org/munnar/mattupetty-kerala.php">Mattupetty</a> is about 13 km out, <a href="https://www.keralatourism.org/destination/echo-point-munnar/17/">Echo Point</a> about 15 km and <a href="https://www.keralatourism.org/routes-locations/top-station/id/16855">Top Station</a> about 34 km by road. On the other side of town, <a href="https://www.keralatourism.org/munnar/attukad-waterfall-munnar.php">Attukad</a> is about 9 km away.</p>
+      <p>Check <a href="https://kfdc.kerala.gov.in/?page_id=1046">KFDC’s Rose Garden contact</a> the day before and confirm the park slot as soon as your date appears. On <a href="/rainy-season/">monsoon days</a>, check the <a href="https://meteogram.imd.gov.in/">IMD forecast for Munnar</a> and road notices again before setting off. In poor visibility drop the most distant stop first.</p>
+      <p>Keep small rupee notes for parking and ask before relying on cards. Download tickets and maps before losing signal. Carry ID, insurance contacts and secure copies of passport and any required visa. Check plug compatibility with your stay and charge a power bank overnight.</p>
+      <p>Ask before photographing people, respect estate boundaries and agree charges before accepting help. Keep valuables with you. For emergencies call <a href="https://sdma.kerala.gov.in/wp-content/uploads/2026/06/Directory-wpn.pdf">112</a> and give the nearest signed landmark.</p>
+      <h2>Munnar route questions</h2>
+      {faq.map(([q,a]) => <details class="card"><summary>{q}</summary><p>{a}</p></details>)}
+      <p><a href="/itineraries/half-day/">Half-day garden plan</a> · <a href="/itineraries/one-day-munnar/">One day in Munnar</a> · <a href="/itineraries/two-day-munnar/">Two-day itinerary</a></p>
+    </div>
+  </section>
+</BaseLayout>
